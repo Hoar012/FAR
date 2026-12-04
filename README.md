@@ -72,6 +72,7 @@ bash scripts/continual.sh
 }
 ```
 
+
 ## <a id="acknowledgements"></a>🙏 Acknowledgements
 This codebase is inspired from the following repositories:
 1. Sudeep Dasari's implementation of Diffusion Policy in [DiT-policy](https://github.com/sudeepdasari/dit-policy) 
